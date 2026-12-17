@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 from app import app
 
-
+from app insert postgres
 VALID_CSV = b"internet,learning,note\n1,2,a\n2,4,b\n3,6,c\n4,8,d\n5,10,e\n"
 NONSIGNIFICANT_NEGATIVE_CSV = b"internet,learning\n1,3\n2,5\n3,1\n4,4\n5,2\n"
 
