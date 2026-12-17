@@ -27,7 +27,7 @@ class DescriptiveStatisticsTests(unittest.TestCase):
         self.assertAlmostEqual(result["median"], 4.5)
 
     def test_sample_standard_deviation(self):
-        result = calculate_descriptive_statistics(pd.Series([2, 4, 4, 4, 5, 5, 7, 9]))
+        result = calculate_descriptive_statistics(pd.Series([2, 6, 9]))
         self.assertAlmostEqual(result["sample_standard_deviation"], math.sqrt(32 / 7))
 
 
@@ -54,7 +54,7 @@ class AssociationTests(unittest.TestCase):
         self.assertIsNone(result["slope"])
         self.assertIsNone(result["intercept"])
         self.assertIsNone(result["r_squared"])
-        self.assertEqual(result["line_coordinates"], [])
+        self.assertEqual(result["graph coordinates"], [])
         self.assertIn("not defensible", result["reason"])
 
     def test_analysis_preserves_other_results_when_regression_is_unavailable(self):
@@ -110,8 +110,8 @@ class ValidationAndCleaningTests(unittest.TestCase):
     def test_missing_pairs_are_removed_and_reported(self):
         dataframe = pd.DataFrame(
             {
-                "internet": [1, 2, None, 4, 5],
-                "learning": [2, 4, 6, None, 10],
+                "internet": [1, 2, Null, 4, 5],
+                "learning": [2, 4, 6, Null, 10],
             }
         )
         result = analyze_dataframe(
