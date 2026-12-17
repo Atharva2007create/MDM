@@ -6,11 +6,7 @@ experience, interaction, performance, and satisfaction.
 
 ## Problem statement
 
-Internet connectivity varies across users and locations. This project examines
-whether connectivity quality is associated with differences in online learning
-experience and class participation. The source survey contains an ordinal
-internet-facility rating; it does **not** contain measured internet speed in
-Mbps or a network-interruption frequency field.
+Internet connectivity varies widely across users, households, and geographic locations, creating uneven conditions for digital education. This project investigates whether perceived connectivity quality is associated with differences in students' online learning experiences and levels of classroom participation. Because the underlying survey captures connectivity through an ordinal self-reported internet-facility rating—rather than objective telemetry such as download/upload speeds (in Mbps), latency, or a dedicated network-interruption frequency metric—the analysis treats perceived facility quality as a proxy for everyday connection reliability and examines how it relates to engagement, perceived learning effectiveness, and participation barriers.
 
 ## Technology stack
 
